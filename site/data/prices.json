@@ -6,13 +6,13 @@
       "id": "pyaterochka",
       "name": "Пятёрочка",
       "url": "https://5ka.ru/",
-      "checkedAt": "2026-12-06T00:12:29Z",
+      "checkedAt": "2026-12-06T07:45:45Z",
       "location": null,
       "status": "unavailable",
       "updatedAt": null,
       "error": {
-        "code": "network",
-        "message": "Не удалось установить проверенное HTTPS-соединение с магазином."
+        "code": "access_denied",
+        "message": "Источник ограничил доступ (HTTP 403)."
       },
       "offers": []
     },
@@ -20,13 +20,13 @@
       "id": "magnit",
       "name": "Магнит",
       "url": "https://magnit.ru/",
-      "checkedAt": "2026-12-06T00:12:29Z",
+      "checkedAt": "2026-12-06T07:45:45Z",
       "location": null,
       "status": "unavailable",
       "updatedAt": null,
       "error": {
-        "code": "network",
-        "message": "Не удалось установить проверенное HTTPS-соединение с магазином."
+        "code": "unconfigured",
+        "message": "Разрешённый источник цен для конкретного магазина Оренбурга пока не подтверждён."
       },
       "offers": []
     },
@@ -34,7 +34,7 @@
       "id": "lenta",
       "name": "Лента",
       "url": "https://lenta.com/",
-      "checkedAt": "2026-12-06T00:12:29Z",
+      "checkedAt": "2026-12-06T07:45:45Z",
       "location": null,
       "status": "unavailable",
       "updatedAt": null,
@@ -48,13 +48,13 @@
       "id": "perekrestok",
       "name": "Перекрёсток",
       "url": "https://www.perekrestok.ru/",
-      "checkedAt": "2026-12-06T00:12:29Z",
+      "checkedAt": "2026-12-06T07:45:45Z",
       "location": null,
       "status": "unavailable",
       "updatedAt": null,
       "error": {
-        "code": "network",
-        "message": "Не удалось установить проверенное HTTPS-соединение с магазином."
+        "code": "access_denied",
+        "message": "Источник ограничил доступ (HTTP 403)."
       },
       "offers": []
     },
@@ -62,7 +62,7 @@
       "id": "metro",
       "name": "METRO",
       "url": "https://online.metro-cc.ru/",
-      "checkedAt": "2026-12-06T00:12:29Z",
+      "checkedAt": "2026-12-06T07:45:45Z",
       "location": null,
       "status": "unavailable",
       "updatedAt": null,
